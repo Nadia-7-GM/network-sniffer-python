@@ -1,0 +1,1 @@
+This project is a basic network sniffer built using Python and Scapy. It captures live network packets and analyzes key details such as source IP, destination IP, protocol, and port numbers. The tool demonstrates how data flows through a network and provides insight into packet structure and traffic monitoring.
